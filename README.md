@@ -1,2 +1,2 @@
-# Playwright_Practise
-Showcasing all the learnings about Playwright with Typescript.
+# TYPESCRIPT
+Showcasing all the learnings about Typescript.
